@@ -1,0 +1,5 @@
+packages:
+    ips_processor:
+        interfaces:
+            Client:
+            Repository:

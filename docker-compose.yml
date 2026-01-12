@@ -1,0 +1,10 @@
+services:
+  aerospike:
+    image: aerospike/aerospike-server-enterprise
+    container_name: aerospike
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./aerospike.conf:/etc/aerospike/aerospike.conf
+      - ./data:/opt/aerospike/data
+    command: ["asd", "--foreground", "--config-file", "/etc/aerospike/aerospike.conf"]
